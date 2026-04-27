@@ -1,5 +1,14 @@
+<<<<<<< HEAD
 _site
 .sass-cache
 .jekyll-cache
 .jekyll-metadata
 vendor
+=======
+__pycache__
+.git
+.pytest_cache
+.mypy_cache
+**.zip
+**.DS_Store
+>>>>>>> f17cfa5f9d1259c4558beefcebee05b458e0e434
