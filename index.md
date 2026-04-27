@@ -17,13 +17,13 @@ Our idea for creating value for COMP110's stakeholders was to allow students wit
 # Data
 
 ## Distribution of Difficulty Ratings Among Students With Prior Experience
-<img src="GoHeels/static/imgs/graph1.png" alt="Most students with prior experience rate COMP110 a 4/7 in difficulty."  width="500"/>
+<img src="static/imgs/graph1.png" alt="Most students with prior experience rate COMP110 a 4/7 in difficulty."  width="500"/>
 
 ## Distribution of Pace Ratings Among Students With Prior Experience
-<img src="GoHeels/static/imgs/graph2.png" alt="Most students with prior experience rate COMP110 a 4/7 or 5/7 in pacing."  width="500"/>
+<img src="static/imgs/graph2.png" alt="Most students with prior experience rate COMP110 a 4/7 or 5/7 in pacing."  width="500"/>
 
 ## Distribution of Prior Experience Among Freshman Students
-<img src="GoHeels/static/imgs/graph3.png" alt="The majority of freshman students enrolled in COMP110 have none to less than one month of coding experience."  width="500"/>
+<img src="static/imgs/graph3.png" alt="The majority of freshman students enrolled in COMP110 have none to less than one month of coding experience."  width="500"/>
 
 # Analyis
 
